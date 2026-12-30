@@ -1,0 +1,4 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>AutoForge checkout</title>
+<style>body{font:18px system-ui;background:#edf2f9;max-width:540px;margin:60px auto;padding:28px}button,input{padding:12px;border-radius:8px;margin:10px 0}button{background:#203e72;color:white;border:0}</style>
+<h1>Sample checkout</h1><button id="add">Add notebook</button><p>Items: <output id="count">0</output></p><label for="name">Customer name</label><br><input id="name"><br><button id="checkout">Place order</button><p role="status" id="status"></p>
+<script>let count=0;document.querySelector('#add').onclick=()=>{document.querySelector('#count').textContent=++count};document.querySelector('#checkout').onclick=()=>{const statusEl=document.querySelector('#status');statusEl.textContent=count===0?'Add an item':!document.querySelector('#name').value.trim()?'Enter your name':'Order confirmed'}</script></html>
